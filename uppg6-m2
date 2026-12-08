@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Uppgift 6</title>
+    <style>
+        .heldragen {
+            border: 2px solid black;
+            padding: 15px;
+            margin: 10px;
+        }
+        .prickig {
+            border: 2px dotted green;
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="heldragen" id="minRuta">
+        <p>text</p>
+    </div>
+
+    <script>
+        
+        let ruta = document.getElementById("minRuta");
+
+        
+        let rubrik = document.createElement("h2");
+        rubrik.textContent = "Min egen rubrik";
+        ruta.prepend(rubrik);
+ 
+        let nyttP = document.createElement("p");
+        nyttP.textContent = "hej.";
+        nyttP.className = "prickig";
+        ruta.appendChild(nyttP);
+    </script>
+</body>
+</html>

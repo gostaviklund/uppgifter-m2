@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Uppgift 7</title>
+    <style>
+        .solid {
+            border: 2px solid black;
+            padding: 15px;
+            margin: 15px;
+        }
+        .dotted {
+            border: 2px dotted black;
+            padding: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="solid">Header</header>
+
+    <main class="solid" id="main">
+        <section class="solid" id="sec1">
+            <p>Klicka på sidan</p>
+        </section>
+    </main>
+
+    <script>
+        const main = document.getElementById("main");
+        const sec1 = document.getElementById("sec1");
+
+        document.addEventListener("click", function () {
+            const rubrik = document.createElement("h2");
+            rubrik.textContent = "Rubrik";
+            rubrik.className = "dotted";
+            main.prepend(rubrik);
+
+            const underrubrik = document.createElement("h3");
+            underrubrik.textContent = "Underrubrik";
+            underrubrik.className = "dotted";
+
+            const text1 = document.createElement("p");
+            text1.textContent = "Text 1";
+            text1.className = "dotted";
+
+            const text2 = document.createElement("p");
+            text2.textContent = "Text 2";
+            text2.className = "dotted";
+
+            const inreSec = document.createElement("section");
+            inreSec.textContent = "Inre section";
+            inreSec.className = "dotted";
+
+            sec1.prepend(underrubrik);
+            sec1.appendChild(text1);
+            sec1.appendChild(text2);
+            sec1.appendChild(inreSec);
+
+            const sec2 = document.createElement("section");
+            sec2.textContent = "Section 2";
+            sec2.className = "dotted";
+            main.appendChild(sec2);
+
+            const fot = document.createElement("footer");
+            fot.textContent = "Footer";
+            fot.className = "dotted";
+            document.body.appendChild(fot);
+        }, { once: true });
+    </script>
+</body>
+</html>
